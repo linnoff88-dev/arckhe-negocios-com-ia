@@ -8,7 +8,7 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![NegêÂ³cios com IA](guia/assets/banner.jpg)](https://inematds.github.io/negocios-com-ia/guia/)
+[![NegêÂ³cios com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
 ## O que êÂ©
 
@@ -16,9 +16,9 @@ Todo dia aparece um negêÂ³cio novo para abrir com inteligêÂªncia artif
 
 ## ê°Å¸ââ PêÂ¡gina
 
-- Ranking dos 13 negêÂ³cios: **https://inematds.github.io/negocios-com-ia/guia/**
-- Escada, teste e plano de 90 dias: **https://inematds.github.io/negocios-com-ia/guia/escada/**
-- VêÂ­deo (16:9 e short): **https://inematds.github.io/negocios-com-ia/videos/**
+- Ranking dos 13 negêÂ³cios: **https://linnoff88-dev.github.io/arckhe-/guia/**
+- Escada, teste e plano de 90 dias: **https://linnoff88-dev.github.io/arckhe-/guia/escada/**
+- VêÂ­deo (16:9 e short): **https://linnoff88-dev.github.io/arckhe-/videos/**
 
 (Exige têÂ©cnica / EspaêÂ§o no mercado / Dura e cresce)
 
@@ -40,7 +40,7 @@ Todo dia aparece um negêÂ³cio novo para abrir com inteligêÂªncia artif
 
 - `conteudo/pt.json` (+ `en.json`, `es.json`) ê¢â¬â negêÂ³cios, notas, degraus, teste, setores, plano.
 - `conteudo/imagens.json` + `scripts/gerar-imagens.sh` ê¢â¬â imagens (Codex image_gen).
-- `scripts/traduzir.sh` ê¢â¬â EN/ES pelo tradutor central `inema-traduz`.
+- `scripts/traduzir.sh` ê¢â¬â EN/ES pelo tradutor central `ARCKHÉ-traduz`.
 - `scripts/build.py` ê¢â¬â gera `guia/`, `guia/escada/` e `en/`, `es/`.
 
 ## O processo, do inêÂ­cio ao fim
@@ -48,12 +48,12 @@ Todo dia aparece um negêÂ³cio novo para abrir com inteligêÂªncia artif
 1. ê°Å¸Â§Â  SessêÂ£o com o Nei: escolher os negêÂ³cios, as notas e escrever `conteudo/pt.json`.
 2. ê°Å¸Â§Â  Descrever as cenas em `conteudo/imagens.json`.
 3. ê¢Å¡â¢ê¯Â¸Â `scripts/gerar-imagens.sh` ê¢â¬â Codex gera as 13 imagens (4 em paralelo).
-4. ê¢Å¡â¢ê¯Â¸Â `scripts/traduzir.sh` ê¢â¬â `inema-traduz` traduz para EN e ES e confere a estrutura.
+4. ê¢Å¡â¢ê¯Â¸Â `scripts/traduzir.sh` ê¢â¬â `ARCKHÉ-traduz` traduz para EN e ES e confere a estrutura.
 5. ê¢Å¡â¢ê¯Â¸Â `gerar-banner.sh` (skill projetos-landing-guia) ê¢â¬â banners live e grade PT/EN/ES.
 6. ê¢Å¡â¢ê¯Â¸Â `python3 scripts/build.py` ê¢â¬â monta ranking e escada nos 3 idiomas.
 7. ê°Å¸Â§Â  Conferir no navegador (360 px a 1920 px, teste e abas) e `git push` (GitHub Pages).
-8. ê°Å¸Â¤â Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estêÂºdio HeyGen) ê¢â â lives1 + Metricool inematds.
-9. ê°Å¸Â§Â  Portal (inema.club), êÂ¡rea no eventos e têÂ³pico no Telegram INEMA.IA.
+8. ê°Å¸Â¤â Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estêÂºdio HeyGen) ê¢â â lives1 + Metricool linnoff88-dev.
+9. ê°Å¸Â§Â  Portal (ARCKHÉ AI), êÂ¡rea no eventos e têÂ³pico no Telegram ARCKHÉ.IA.
 
 ---
 

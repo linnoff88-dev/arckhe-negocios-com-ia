@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Negocios con IA](guia/assets/banner-es.jpg)](https://inematds.github.io/negocios-com-ia/guia/es/)
+[![Negocios con IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
 
 ## Qué es
 
@@ -10,9 +10,9 @@ Cada día aparece un nuevo negocio que puedes iniciar con inteligencia artificia
 
 ## 📖 Página
 
-- Ranking de los 13 negocios: **https://inematds.github.io/negocios-com-ia/guia/es/**
-- Video (16:9 y short, en portugués): **https://inematds.github.io/negocios-com-ia/videos/**
-- Escalera, test y plan de 90 días: **https://inematds.github.io/negocios-com-ia/guia/es/escada/**
+- Ranking de los 13 negocios: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
+- Video (16:9 y short, en portugués): **https://linnoff88-dev.github.io/arckhe-/videos/**
+- Escalera, test y plan de 90 días: **https://linnoff88-dev.github.io/arckhe-/guia/es/escada/**
 
 (Exigencia técnica / Espacio en el mercado / Durabilidad y crecimiento)
 
@@ -34,7 +34,7 @@ Cada día aparece un nuevo negocio que puedes iniciar con inteligencia artificia
 
 - `conteudo/pt.json` (+ `en.json`, `es.json`) — negócios, notas, degraus, teste, setores, plano.
 - `conteudo/imagens.json` + `scripts/gerar-imagens.sh` — imagens (Codex image_gen).
-- `scripts/traduzir.sh` — EN/ES pelo tradutor central `inema-traduz`.
+- `scripts/traduzir.sh` — EN/ES pelo tradutor central `ARCKHÉ-traduz`.
 - `scripts/build.py` — gera `guia/`, `guia/escada/` e `en/`, `es/`.
 
 ## El proceso, de principio a fin
@@ -42,9 +42,9 @@ Cada día aparece un nuevo negocio que puedes iniciar con inteligencia artificia
 1. 🧠 Sessêo com o Nei: escolher os negócios, as notas e escrever `conteudo/pt.json`.
 2. 🧠 Descrever as cenas em `conteudo/imagens.json`.
 3. ⚙️ `scripts/gerar-imagens.sh` — Codex gera as 13 imagens (4 em paralelo).
-4. ⚙️ `scripts/traduzir.sh` — `inema-traduz` traduz para EN e ES e confere a estrutura.
+4. ⚙️ `scripts/traduzir.sh` — `ARCKHÉ-traduz` traduz para EN e ES e confere a estrutura.
 5. ⚙️ `gerar-banner.sh` (skill projetos-landing-guia) — banners live e grade PT/EN/ES.
 6. ⚙️ `python3 scripts/build.py` — monta ranking e escada nos 3 idiomas.
 7. 🧠 Conferir no navegador (360 px a 1920 px, teste e abas) e `git push` (GitHub Pages).
-8. 🤖 Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estúdio HeyGen) → lives1 + Metricool inematds.
-9. 🧠 Portal (inema.club), área no eventos e tópico no Telegram INEMA.IA.
+8. 🤖 Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estúdio HeyGen) → lives1 + Metricool linnoff88-dev.
+9. 🧠 Portal (ARCKHÉ AI), área no eventos e tópico no Telegram ARCKHÉ.IA.

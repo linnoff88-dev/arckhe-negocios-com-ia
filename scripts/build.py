@@ -6,8 +6,8 @@ import json, html, pathlib, sys
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SLUG = "negocios-com-ia"
-REPO = f"https://github.com/inematds/{SLUG}"
-BASE = f"https://inematds.github.io/{SLUG}/guia/"
+REPO = f"https://github.com/linnoff88-dev/{SLUG}"
+BASE = f"https://linnoff88-dev.github.io/arckhe-{SLUG}/guia/"
 LANGS = {"pt": ("pt-BR", ""), "en": ("en", "en"), "es": ("es", "es")}
 E = html.escape
 CSS = (RAIZ / "scripts/base.css").read_text() + r"""
@@ -129,7 +129,7 @@ def barra(ui, sel, inicio, links):
     return f"""<nav><div class="wrap">
   <a class="brand" href="{inicio}"><span class="emoji">🪜</span> {E(ui["brand"])}</a>
   <span class="sep">|</span>
-  <span class="clubpro"><a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a></span>
+  <span class="clubpro"><a class="ARCKHÉ" href="https://ARCKHÉ AI" target="_blank" rel="noopener">ARCKHÉ AI</a><span class="sep">-</span><a class="pro" href="https://ARCKHÉ.pro" target="_blank" rel="noopener">PRO</a></span>
   <div class="links">
     {links}
     <span class="lang">{sel}</span>
@@ -142,7 +142,7 @@ def barra(ui, sel, inicio, links):
 def rodape(ui, extra_js=""):
     return f"""<footer><div class="wrap">
   <span class="pill">HTML + CSS</span><span class="pill">PT · EN · ES</span>
-  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">inematds/{SLUG}</a> · <a href="https://inema.club">INEMA.CLUB</a></p>
+  <p style="margin-top:18px">{E(ui["brand"])} · {E(ui["rodape"])} · <a href="{REPO}">linnoff88-dev/{SLUG}</a> · <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div></footer>
 <script>{JS}{extra_js}</script>
 </body>
@@ -211,7 +211,7 @@ def ranking(c, lang):
     <span class="chip">{E(ui["hero_chip"])}</span>
     <h1>{ui["hero_titulo"]}</h1>
     <p class="lead">{E(ui["hero_lead"])}</p>
-    <div class="cta"><a class="btn" href="#lista">{E(ui["cta1"])}</a><a class="btn ghost" href="escada/#teste">{E(ui["cta2"])}</a><a class="btn ghost" href="https://inematds.github.io/{SLUG}/videos/">▶ {E(ui["cta_video"])}</a></div>
+    <div class="cta"><a class="btn" href="#lista">{E(ui["cta1"])}</a><a class="btn ghost" href="escada/#teste">{E(ui["cta2"])}</a><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-{SLUG}/videos/">▶ {E(ui["cta_video"])}</a></div>
   </div>
   <figure><img src="{a}/banner{suf}.jpg" alt="{E(ui["hero_alt"])}" width="1400" height="788"></figure>
 </div></header>

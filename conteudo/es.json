@@ -2,7 +2,7 @@
  "lang": "es",
  "ui": {
   "title": "Negocios con IA: los 13 del peor al mejor y por dónde empezar",
-  "description": "Trece negocios que puedes iniciar con inteligencia artificial, evaluados por INEMA según la exigencia técnica, el espacio en el mercado y la durabilidad. Además, un diagnóstico de 6 preguntas, fichas de oferta por sector y un plan de 90 días.",
+  "description": "Trece negocios que puedes iniciar con inteligencia artificial, evaluados por ARCKHÉ según la exigencia técnica, el espacio en el mercado y la durabilidad. Además, un diagnóstico de 6 preguntas, fichas de oferta por sector y un plan de 90 días.",
   "brand": "Negocios con IA",
   "nav_ranking": "Ranking",
   "nav_escada": "Escalera",
@@ -10,7 +10,7 @@
   "toggle": "Cambiar tema",
   "hero_chip": "13 negocios · 3 calificaciones · 1 escalera",
   "hero_titulo": "Negocios con IA: del <span class=\"amb\">peor al mejor</span> y por dónde empezar",
-  "hero_lead": "Trece negocios que puedes iniciar hoy con IA, del peor al mejor para construir, con la calificación de INEMA en técnica, mercado y durabilidad, y la escalera que muestra por dónde entrar y cómo subir.",
+  "hero_lead": "Trece negocios que puedes iniciar hoy con IA, del peor al mejor para construir, con la calificación de ARCKHÉ en técnica, mercado y durabilidad, y la escalera que muestra por dónde entrar y cómo subir.",
   "cta1": "Ver el ranking",
   "cta2": "Hacer el test",
   "cta_video": "Ver el video",
@@ -39,7 +39,7 @@
   "oferta": "La oferta en una frase",
   "kpi": "El número que mides con el cliente",
   "degrau": "Peldaño",
-  "rel_titulo": "Proyectos y cursos INEMA para empezar",
+  "rel_titulo": "Proyectos y cursos ARCKHÉ para empezar",
   "rel_projeto": "Proyecto",
   "rel_curso": "Curso",
   "rel_nota": "Algunos de estos materiales todavía están solo en portugués.",
@@ -71,7 +71,7 @@
   "teste_ficha": "Ver la ficha completa",
   "fichas_chip": "Ofertas listas",
   "fichas_titulo": "La ficha de oferta de cada negocio",
-  "fichas_sub": "Para cada negocio: la frase que usas para vender, el número que prometes mejorar y el kit INEMA para preparar la demostración.",
+  "fichas_sub": "Para cada negocio: la frase que usas para vender, el número que prometes mejorar y el kit ARCKHÉ para preparar la demostración.",
   "setores_chip": "Por sector",
   "setores_titulo": "El mismo negocio se convierte en una oferta concreta en cada sector",
   "setores_sub": "El cliente no compra «IA». Compra menos llamadas perdidas, más citas programadas y menos horas de escritura. Elige un sector y mira la oferta de cada peldaño.",
@@ -81,7 +81,7 @@
   "foco_chip": "La regla que más cuenta",
   "foco_titulo": "Elige uno y quédate con él",
   "foco_texto": "Quienes tienen éxito rara vez eligieron el negocio perfecto en el momento perfecto. Eligieron uno, perseveraron el tiempo suficiente y no cambiaron de nicho cada tres semanas. Usa el test para decidir, no para postergar.",
-  "rodape": "Contenido abierto y gratuito de INEMA.CLUB",
+  "rodape": "Contenido abierto y gratuito de ARCKHÉ AI",
   "aviso": "Los valores son rangos de referencia de lo que se cobra en Brasil en 2026, no una promesa de ingresos. El resultado depende de la oferta, el sector, la ejecución y el tiempo.",
   "degrau_nota": "El peldaño es otra escala: muestra cuánta experiencia comprobable y confianza necesitas para vender ese negocio. Por eso, el orden de la lista y el de la escalera no son iguales: en la escalera descubres por dónde entrar.",
   "teste_topo": "Ya estás en el peldaño más alto: el siguiente paso es atender a más empresas o sumar el otro negocio de arriba."
@@ -124,13 +124,13 @@
     {
      "t": "curso",
      "nome": "Inmersión: de cero a la aplicación con IA",
-     "url": "https://inematds.github.io/vibecode-imersao/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Del prototipo al producto con IA, paso a paso."
     },
     {
      "t": "projeto",
-     "nome": "inema-business-discovery",
-     "url": "https://inematds.github.io/inema-business-discovery/guia/",
+     "nome": "ARCKHÉ-business-discovery",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Agentes que comprueban si hay compradores para la idea antes de que la construyas."
     }
    ]
@@ -165,14 +165,14 @@
     {
      "t": "projeto",
      "nome": "video-sem-rosto",
-     "url": "https://inematds.github.io/video-sem-rosto/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Video 16:9 sin cámara ni avatar, con voz local.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "clone-viral-hypit",
-     "url": "https://inematds.github.io/clone-viral-hypit/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Descubre qué se vuelve viral en el nicho y crea tu propia versión."
     }
    ]
@@ -207,14 +207,14 @@
     {
      "t": "projeto",
      "nome": "site-inspirado",
-     "url": "https://inematds.github.io/site-inspirado/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Las referencias se convierten en estilo, imágenes y un sitio listo para mostrar.",
      "i18n": true
     },
     {
      "t": "projeto",
-     "nome": "inemaseo-metodo",
-     "url": "https://inematds.github.io/inemaseo-metodo/guia/",
+     "nome": "ARCKHÉseo-metodo",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Haz que el sitio de tu cliente aparezca en Google y en las búsquedas con IA.",
      "i18n": true
     }
@@ -249,14 +249,14 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "inema-agent-runtime",
-     "url": "https://inematds.github.io/inema-agent-runtime/guia/",
+     "nome": "ARCKHÉ-agent-runtime",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Base para ejecutar los asistentes de la empresa en un solo lugar."
     },
     {
      "t": "projeto",
      "nome": "claude-escritorio",
-     "url": "https://inematds.github.io/claude-escritorio/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "El asistente que trabaja con los archivos de la oficina.",
      "i18n": true
     }
@@ -291,15 +291,15 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "inemaseo-metodo",
-     "url": "https://inematds.github.io/inemaseo-metodo/guia/",
+     "nome": "ARCKHÉseo-metodo",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Método SEO + GEO para Google, Bing y las búsquedas con IA.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "claude-seo",
-     "url": "https://inematds.github.io/claude-seo/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Auditoría técnica y optimización para búsquedas con IA con Claude Code."
     }
    ]
@@ -334,13 +334,13 @@
     {
      "t": "curso",
      "nome": "Fundamentos de automatización con n8n",
-     "url": "https://inematds.github.io/N8Nb/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Crea automatizaciones conectando tus sistemas, paso a paso."
     },
     {
      "t": "projeto",
      "nome": "raio-x-margem",
-     "url": "https://inematds.github.io/raio-x-margem/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Encuentra dónde pierde dinero el negocio y muéstralo en reales."
     }
    ]
@@ -375,13 +375,13 @@
     {
      "t": "curso",
      "nome": "PHA 2030 — personas preparadas para la IA",
-     "url": "https://inematds.github.io/pha2030-aula/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Prepara a personas y empresas para adoptar la IA con criterio."
     },
     {
      "t": "curso",
      "nome": "Crea tu método",
-     "url": "https://inematds.github.io/crie-seu-metodo-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Convierte lo que sabes en un método que puedas enseñar."
     }
    ]
@@ -416,21 +416,21 @@
     {
      "t": "projeto",
      "nome": "atende-clinica",
-     "url": "https://inematds.github.io/atende-clinica/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Atención con IA para clínicas: agenda, preguntas y seguimiento.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://inematds.github.io/atende-leads/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "El contacto de WhatsApp llega de inmediato al colaborador disponible.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-academia",
-     "url": "https://inematds.github.io/atende-academia/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Gimnasio: planes, clases con cupos y registro por WhatsApp."
     }
    ]
@@ -464,21 +464,21 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "carrossel-inema",
-     "url": "https://inematds.github.io/carrossel-inema/guia/",
+     "nome": "carrossel-ARCKHÉ",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Un guion se convierte en carruseles e historias listos para publicar.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "video-codigo",
-     "url": "https://inematds.github.io/video-codigo/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Video creado con código y voz local, sin generadores de pago."
     },
     {
      "t": "curso",
      "nome": "Monetización para creadores",
-     "url": "https://inematds.github.io/curso-monetizacao-criadores/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Presupuestos, paquetes y portafolio para vender servicios de producción."
     }
    ]
@@ -513,14 +513,14 @@
     {
      "t": "projeto",
      "nome": "prospeccao-por-sinais",
-     "url": "https://inematds.github.io/prospeccao-por-sinais/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Encuentra quién muestra señales de compra y contáctalo en el momento oportuno.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://inematds.github.io/atende-leads/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Cada contacto que llega recibe atención de inmediato.",
      "i18n": true
     }
@@ -556,13 +556,13 @@
     {
      "t": "curso",
      "nome": "Crea tu método",
-     "url": "https://inematds.github.io/crie-seu-metodo-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Organiza lo que sabes en un método con nombre propio."
     },
     {
      "t": "projeto",
-     "nome": "carrossel-inema",
-     "url": "https://inematds.github.io/carrossel-inema/guia/",
+     "nome": "carrossel-ARCKHÉ",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Publica con constancia sin pasar el día diseñando.",
      "i18n": true
     }
@@ -598,19 +598,19 @@
     {
      "t": "curso",
      "nome": "Mapa del Cliente (método DICA)",
-     "url": "https://inematds.github.io/mapacliente/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Forma consultores de IA para pequeñas empresas."
     },
     {
      "t": "curso",
      "nome": "Consultoría de IA: del diagnóstico a la entrega",
-     "url": "https://inematds.github.io/formacao-vendas-ia-consultoria/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Diagnóstico, diseño de soluciones, precio, entrega y crecimiento."
     },
     {
      "t": "projeto",
      "nome": "empresa-de-ia",
-     "url": "https://inematds.github.io/empresa-de-ia/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Kit para llevar IA a pequeñas y medianas empresas.",
      "i18n": true
     }
@@ -646,13 +646,13 @@
     {
      "t": "curso",
      "nome": "Claude como gestor de agentes",
-     "url": "https://inematds.github.io/claude-gestor-de-agentes-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Coordina varios agentes y equipos desde una sola pantalla."
     },
     {
      "t": "projeto",
-     "nome": "inema-business-discovery",
-     "url": "https://inematds.github.io/inema-business-discovery/guia/",
+     "nome": "ARCKHÉ-business-discovery",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Agentes que descubren y validan oportunidades de negocio."
     }
    ]

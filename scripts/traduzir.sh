@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Traduz conteudo/pt.json para en/es pelo tradutor central (inema-traduz). Uso: scripts/traduzir.sh [en es]
+# Traduz conteudo/pt.json para en/es pelo tradutor central (ARCKHÉ-traduz). Uso: scripts/traduzir.sh [en es]
 set -u; cd "$(dirname "$0")/.."
 for L in "${@:-en es}"; do for l in $L; do
   case $l in en) nome="inglês (público global)"; moeda="mantenha os valores em reais (R\$) como estêo, porque sêo do Brasil, e acrescente '(Brazil)' só na primeira mençêo no campo ui.aviso";; es) nome="espanhol neutro da América Latina"; moeda="mantenha os valores em reais (R\$) como estêo, porque sêo do Brasil,";; esac
-  { echo "Traduza este JSON para $nome. Regras: devolva SOMENTE o JSON válido, sem comentário e sem cercas de código; mesma estrutura, mesmas chaves, mesma ordem; nêo traduza chaves, ids, emojis, URLs, números, os campos \"t\":\"projeto\"/\"curso\" nem nomes de projeto em minúsculas com hífen (ex.: site-inspirado); mantenha tags HTML como <span class=\"amb\">; troque \"lang\" para \"$l\"; $moeda. Nomes de cursos podem ser traduzidos. WhatsApp, ChatGPT, Gemini, Claude e Perplexity ficam iguais."; echo; cat conteudo/pt.json; } | inema-traduz > conteudo/$l.raw
+  { echo "Traduza este JSON para $nome. Regras: devolva SOMENTE o JSON válido, sem comentário e sem cercas de código; mesma estrutura, mesmas chaves, mesma ordem; nêo traduza chaves, ids, emojis, URLs, números, os campos \"t\":\"projeto\"/\"curso\" nem nomes de projeto em minúsculas com hífen (ex.: site-inspirado); mantenha tags HTML como <span class=\"amb\">; troque \"lang\" para \"$l\"; $moeda. Nomes de cursos podem ser traduzidos. WhatsApp, ChatGPT, Gemini, Claude e Perplexity ficam iguais."; echo; cat conteudo/pt.json; } | ARCKHÉ-traduz > conteudo/$l.raw
   python3 - "$l" <<'PY'
 import json,sys,re
 l=sys.argv[1]; s=open(f'conteudo/{l}.raw').read()

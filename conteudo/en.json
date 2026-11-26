@@ -2,7 +2,7 @@
  "lang": "en",
  "ui": {
   "title": "AI Businesses: 13 Ranked from Worst to Best—and Where to Start",
-  "description": "Thirteen businesses you can start with artificial intelligence, evaluated by INEMA for technical requirements, market opportunity, and durability. Plus a 6-question assessment, offer sheets by industry, and a 90-day plan.",
+  "description": "Thirteen businesses you can start with artificial intelligence, evaluated by ARCKHÉ for technical requirements, market opportunity, and durability. Plus a 6-question assessment, offer sheets by industry, and a 90-day plan.",
   "brand": "AI Businesses",
   "nav_ranking": "Ranking",
   "nav_escada": "Ladder",
@@ -10,7 +10,7 @@
   "toggle": "Toggle theme",
   "hero_chip": "13 businesses · 3 scores · 1 ladder",
   "hero_titulo": "AI Businesses: from <span class=\"amb\">worst to best</span>—and where to start",
-  "hero_lead": "Thirteen businesses you can start today with AI, ranked from worst to best for building, with INEMA’s scores for technical skills, market opportunity, and durability—and a ladder showing where to enter and how to move up.",
+  "hero_lead": "Thirteen businesses you can start today with AI, ranked from worst to best for building, with ARCKHÉ’s scores for technical skills, market opportunity, and durability—and a ladder showing where to enter and how to move up.",
   "cta1": "See the ranking",
   "cta2": "Take the assessment",
   "cta_video": "Watch the video",
@@ -39,7 +39,7 @@
   "oferta": "The offer in one sentence",
   "kpi": "The number you track with the client",
   "degrau": "Step",
-  "rel_titulo": "INEMA projects and courses to get started",
+  "rel_titulo": "ARCKHÉ projects and courses to get started",
   "rel_projeto": "Project",
   "rel_curso": "Course",
   "rel_nota": "Some of these resources are still available only in Portuguese.",
@@ -71,7 +71,7 @@
   "teste_ficha": "See the full profile",
   "fichas_chip": "Ready-to-use offers",
   "fichas_titulo": "The offer sheet for each business",
-  "fichas_sub": "For each business: the line you use to sell it, the number you promise to improve, and the INEMA kit to build a demo.",
+  "fichas_sub": "For each business: the line you use to sell it, the number you promise to improve, and the ARCKHÉ kit to build a demo.",
   "setores_chip": "By industry",
   "setores_titulo": "The same business becomes a concrete offer in each industry",
   "setores_sub": "Clients do not buy \"AI.\" They buy fewer missed calls, more appointments booked, and fewer hours spent typing. Choose an industry to see the offer for each step.",
@@ -81,7 +81,7 @@
   "foco_chip": "The rule that matters most",
   "foco_titulo": "Choose one and stick with it",
   "foco_texto": "People who succeed rarely chose the perfect business at the perfect time. They chose one, stuck with it long enough, and did not switch niches every three weeks. Use the assessment to decide, not to procrastinate.",
-  "rodape": "Open and free content from INEMA.CLUB",
+  "rodape": "Open and free content from ARCKHÉ AI",
   "aviso": "Prices are reference ranges for what people charge in Brazil (Brazil) in 2026, not a promise of earnings. Results depend on the offer, industry, execution, and time.",
   "degrau_nota": "The step is a different scale: it shows how much proof and trust you need to sell that business. That is why the list ranking and the ladder order are not the same—the ladder is where you discover where to enter.",
   "teste_topo": "You are already at the highest step: the next move is to serve more companies or add the other business at the top."
@@ -124,13 +124,13 @@
     {
      "t": "curso",
      "nome": "Immersion: From Zero to an AI App",
-     "url": "https://inematds.github.io/vibecode-imersao/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "From prototype to AI product, step by step."
     },
     {
      "t": "projeto",
-     "nome": "inema-business-discovery",
-     "url": "https://inematds.github.io/inema-business-discovery/guia/",
+     "nome": "ARCKHÉ-business-discovery",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Agents that test whether an idea has buyers before you build it."
     }
    ]
@@ -165,14 +165,14 @@
     {
      "t": "projeto",
      "nome": "video-sem-rosto",
-     "url": "https://inematds.github.io/video-sem-rosto/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "16:9 video without a camera or avatar, with locally generated voice.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "clone-viral-hypit",
-     "url": "https://inematds.github.io/clone-viral-hypit/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Find what goes viral in your niche and create your own version."
     }
    ]
@@ -207,14 +207,14 @@
     {
      "t": "projeto",
      "nome": "site-inspirado",
-     "url": "https://inematds.github.io/site-inspirado/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Turn references into a style, images, and a website ready to show.",
      "i18n": true
     },
     {
      "t": "projeto",
-     "nome": "inemaseo-metodo",
-     "url": "https://inematds.github.io/inemaseo-metodo/guia/",
+     "nome": "ARCKHÉseo-metodo",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Help the client’s website appear on Google and in AI search results.",
      "i18n": true
     }
@@ -249,14 +249,14 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "inema-agent-runtime",
-     "url": "https://inematds.github.io/inema-agent-runtime/guia/",
+     "nome": "ARCKHÉ-agent-runtime",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "A foundation for running the company’s assistants in one place."
     },
     {
      "t": "projeto",
      "nome": "claude-escritorio",
-     "url": "https://inematds.github.io/claude-escritorio/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "An assistant that works with the office’s files.",
      "i18n": true
     }
@@ -291,15 +291,15 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "inemaseo-metodo",
-     "url": "https://inematds.github.io/inemaseo-metodo/guia/",
+     "nome": "ARCKHÉseo-metodo",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "An SEO + GEO method for Google, Bing, and AI search.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "claude-seo",
-     "url": "https://inematds.github.io/claude-seo/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Technical audit and AI search optimization with Claude Code."
     }
    ]
@@ -334,13 +334,13 @@
     {
      "t": "curso",
      "nome": "n8n Automation Fundamentals",
-     "url": "https://inematds.github.io/N8Nb/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Build automations that connect your systems, step by step."
     },
     {
      "t": "projeto",
      "nome": "raio-x-margem",
-     "url": "https://inematds.github.io/raio-x-margem/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Find where the business is losing money and show the amount in reais."
     }
    ]
@@ -375,13 +375,13 @@
     {
      "t": "curso",
      "nome": "PHA 2030 — People Ready for AI",
-     "url": "https://inematds.github.io/pha2030-aula/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Prepare people and companies to adopt AI thoughtfully."
     },
     {
      "t": "curso",
      "nome": "Create Your Method",
-     "url": "https://inematds.github.io/crie-seu-metodo-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Turn what you know into a method you can teach."
     }
    ]
@@ -416,21 +416,21 @@
     {
      "t": "projeto",
      "nome": "atende-clinica",
-     "url": "https://inematds.github.io/atende-clinica/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "AI customer service for clinics: scheduling, questions, and follow-up.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://inematds.github.io/atende-leads/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "WhatsApp leads are routed immediately to an available team member.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-academia",
-     "url": "https://inematds.github.io/atende-academia/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Gym: plans, available classes, and check-in through WhatsApp."
     }
    ]
@@ -464,21 +464,21 @@
    "rel": [
     {
      "t": "projeto",
-     "nome": "carrossel-inema",
-     "url": "https://inematds.github.io/carrossel-inema/guia/",
+     "nome": "carrossel-ARCKHÉ",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Turn a script into carousels and stories ready to publish.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "video-codigo",
-     "url": "https://inematds.github.io/video-codigo/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Create video with code and locally generated voice, without a paid generator."
     },
     {
      "t": "curso",
      "nome": "Monetization for Creators",
-     "url": "https://inematds.github.io/curso-monetizacao-criadores/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Pricing, packages, and a portfolio for selling production services."
     }
    ]
@@ -513,14 +513,14 @@
     {
      "t": "projeto",
      "nome": "prospeccao-por-sinais",
-     "url": "https://inematds.github.io/prospeccao-por-sinais/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Find people showing buying signals and reach out at the right time.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://inematds.github.io/atende-leads/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Every incoming lead gets an immediate response.",
      "i18n": true
     }
@@ -556,13 +556,13 @@
     {
      "t": "curso",
      "nome": "Create Your Method",
-     "url": "https://inematds.github.io/crie-seu-metodo-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Organize what you know into a named method."
     },
     {
      "t": "projeto",
-     "nome": "carrossel-inema",
-     "url": "https://inematds.github.io/carrossel-inema/guia/",
+     "nome": "carrossel-ARCKHÉ",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Publish consistently without spending all day on design.",
      "i18n": true
     }
@@ -598,19 +598,19 @@
     {
      "t": "curso",
      "nome": "Customer Map (DICA Method)",
-     "url": "https://inematds.github.io/mapacliente/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Trains AI consultants to work with small businesses."
     },
     {
      "t": "curso",
      "nome": "AI Consulting: From Diagnosis to Delivery",
-     "url": "https://inematds.github.io/formacao-vendas-ia-consultoria/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Diagnosis, solution design, pricing, delivery, and growth."
     },
     {
      "t": "projeto",
      "nome": "empresa-de-ia",
-     "url": "https://inematds.github.io/empresa-de-ia/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "A kit for bringing AI to small and medium-sized businesses.",
      "i18n": true
     }
@@ -646,13 +646,13 @@
     {
      "t": "curso",
      "nome": "Claude as an Agent Manager",
-     "url": "https://inematds.github.io/claude-gestor-de-agentes-v72/",
+     "url": "https://linnoff88-dev.github.io/arckhe-/",
      "d": "Coordinate multiple agents and teams on one screen."
     },
     {
      "t": "projeto",
-     "nome": "inema-business-discovery",
-     "url": "https://inematds.github.io/inema-business-discovery/guia/",
+     "nome": "ARCKHÉ-business-discovery",
+     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
      "d": "Agents that discover and validate business opportunities."
     }
    ]
