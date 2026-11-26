@@ -16,10 +16,10 @@
     "cta_video": "Assistir ao vídeo",
     "hero_alt": "Banner Negócios com IA: do pior ao melhor para começar",
     "resumo_chip": "Em resumo",
-    "resumo": "Todo dia aparece um negócio novo para abrir com inteligência artificial, e escolher ficou mais difícil do que construir. Esta página avalia treze deles com três notas de 1 a 5: quanto conhecimento técnico você precisa para entregar algo que alguém pague, quanto espaço existe no mercado (mais compradores do que vendedores) e quanto o negócio dura e cresce sem ser engolido por uma plataforma. A lista vai do pior ao melhor negócio para construir no longo prazo. Isso não é o mesmo que o melhor para começar: o 1º lugar exige experiência que ninguém tem no primeiro dia, e alguns negócios do fim da lista são ótimos para dar o primeiro passo. A regra que aparece no fim é simples: embaixo você vende o que constrói, que fica mais barato a cada mês; em cima você vende o seu julgamento, que fica mais valioso. Por isso a segunda parte é uma escada de quatro degraus, com um teste de 6 perguntas para achar o seu, a oferta pronta de cada negócio, exemplos por setor e um plano de 90 dias. Os valores em reais são faixas de referência do que se cobra, não promessa de ganho.",
+    "resumo": "Todo dia aparece um negócio novo para abrir com inteligência artificial, e escolher ficou mais difícil do que construir. Esta página avalia treze deles com três notas de 1 a 5: quanto conhecimento técnico você precisa para entregar algo que alguém pague, quanto espaço existe no mercado (mais compradores do que vendedores) e quanto o negócio dura e cresce sem ser engolido por uma plataforma. A lista vai do pior ao melhor negócio para construir no longo prazo. Isso nêo é o mesmo que o melhor para começar: o 1º lugar exige experiência que ninguém tem no primeiro dia, e alguns negócios do fim da lista sêo ótimos para dar o primeiro passo. A regra que aparece no fim é simples: embaixo você vende o que constrói, que fica mais barato a cada mês; em cima você vende o seu julgamento, que fica mais valioso. Por isso a segunda parte é uma escada de quatro degraus, com um teste de 6 perguntas para achar o seu, a oferta pronta de cada negócio, exemplos por setor e um plano de 90 dias. Os valores em reais sêo faixas de referência do que se cobra, nêo promessa de ganho.",
     "notas_chip": "Como lemos as notas",
     "notas_titulo": "Três notas, de 1 a 5",
-    "notas_sub": "Nenhum negócio da lista é ruim: todos funcionam para alguém. As notas mostram que tipo de problema você vai ter. A posição não é a soma das notas: ela junta as três com quanto o negócio paga, quanto depende de você e se ele leva você ao próximo degrau.",
+    "notas_sub": "Nenhum negócio da lista é ruim: todos funcionam para alguém. As notas mostram que tipo de problema você vai ter. A posiçêo nêo é a soma das notas: ela junta as três com quanto o negócio paga, quanto depende de você e se ele leva você ao próximo degrau.",
     "n_tec": "Exige técnica",
     "n_tec_d": "Quanto conhecimento você precisa para entregar algo que alguém pague. Nota alta = mais difícil.",
     "n_mer": "Espaço no mercado",
@@ -29,7 +29,7 @@
     "rapido_chip": "Com pressa?",
     "rapido_titulo": "Os 13 em uma linha",
     "rapido_sub": "Do 13º (pior negócio para construir) ao 1º (melhor). Toque num negócio para ver a ficha completa.",
-    "posicao": "Posição",
+    "posicao": "Posiçêo",
     "curta": "Em uma frase",
     "explica": "Como funciona",
     "preco": "Quanto se cobra (referência)",
@@ -42,12 +42,12 @@
     "rel_titulo": "Projetos e cursos INEMA para começar",
     "rel_projeto": "Projeto",
     "rel_curso": "Curso",
-    "rel_nota": "Alguns destes materiais ainda estão só em português.",
-    "img_alt": "Ilustração do negócio",
+    "rel_nota": "Alguns destes materiais ainda estêo só em português.",
+    "img_alt": "Ilustraçêo do negócio",
     "topo": "Voltar à lista",
     "regra_chip": "O que a lista ensina",
     "regra_titulo": "Embaixo você vende o que constrói. Em cima, o seu julgamento.",
-    "regra_texto": "Construir site, automação ou aplicativo fica mais barato a cada mês, porque a própria IA faz boa parte. Diagnosticar o problema certo, convencer uma equipe a mudar e responder pelo resultado continua caro, porque depende de você. Quem começa embaixo não está errado: é ali que se ganha prática e os primeiros clientes. O erro é ficar embaixo.",
+    "regra_texto": "Construir site, automaçêo ou aplicativo fica mais barato a cada mês, porque a própria IA faz boa parte. Diagnosticar o problema certo, convencer uma equipe a mudar e responder pelo resultado continua caro, porque depende de você. Quem começa embaixo nêo está errado: é ali que se ganha prática e os primeiros clientes. O erro é ficar embaixo.",
     "regra_cta": "Ver a escada e fazer o teste",
     "escada_titulo": "A Escada do Negócio com IA: ache o seu degrau e suba",
     "escada_desc": "Teste de 6 perguntas que indica o seu negócio de entrada com IA, a oferta pronta de cada degrau, exemplos por setor (clínica, contabilidade, imobiliária, advocacia, restaurante) e um plano de 90 dias.",
@@ -58,7 +58,7 @@
     "escada_volta": "Ver o ranking completo",
     "degraus_chip": "Os 4 degraus",
     "degraus_titulo": "Cada degrau vende uma coisa diferente",
-    "degraus_sub": "Quanto mais alto, menos você vende horas de construção e mais vende diagnóstico e responsabilidade. Os clientes do degrau de baixo são os mesmos que vão comprar o de cima.",
+    "degraus_sub": "Quanto mais alto, menos você vende horas de construçêo e mais vende diagnóstico e responsabilidade. Os clientes do degrau de baixo sêo os mesmos que vêo comprar o de cima.",
     "teste_chip": "Teste rápido",
     "teste_titulo": "Qual negócio é o seu ponto de partida?",
     "teste_sub": "Seis perguntas, uma resposta por pergunta. Nada é enviado: o cálculo acontece no seu navegador.",
@@ -71,19 +71,19 @@
     "teste_ficha": "Ver a ficha completa",
     "fichas_chip": "Ofertas prontas",
     "fichas_titulo": "A ficha de oferta de cada negócio",
-    "fichas_sub": "Para cada negócio: a frase que você usa para vender, o número que promete mover e o kit INEMA para montar a demonstração.",
+    "fichas_sub": "Para cada negócio: a frase que você usa para vender, o número que promete mover e o kit INEMA para montar a demonstraçêo.",
     "setores_chip": "Por setor",
     "setores_titulo": "O mesmo negócio vira oferta concreta em cada setor",
-    "setores_sub": "Cliente não compra \"IA\". Compra menos ligação perdida, mais consulta marcada, menos hora de digitação. Escolha um setor e veja a oferta de cada degrau.",
+    "setores_sub": "Cliente nêo compra \"IA\". Compra menos ligaçêo perdida, mais consulta marcada, menos hora de digitaçêo. Escolha um setor e veja a oferta de cada degrau.",
     "plano_chip": "Plano de 90 dias",
     "plano_titulo": "Do zero ao primeiro estudo de caso",
     "plano_sub": "O plano vale para qualquer degrau. O que muda é a oferta que você leva.",
     "foco_chip": "A regra que mais conta",
     "foco_titulo": "Escolha um e fique nele",
-    "foco_texto": "Quem dá certo raramente escolheu o negócio perfeito na hora perfeita. Escolheu um, aguentou tempo suficiente e não trocou de nicho a cada três semanas. Use o teste para decidir, não para adiar.",
+    "foco_texto": "Quem dá certo raramente escolheu o negócio perfeito na hora perfeita. Escolheu um, aguentou tempo suficiente e nêo trocou de nicho a cada três semanas. Use o teste para decidir, nêo para adiar.",
     "rodape": "Conteúdo aberto e gratuito do INEMA.CLUB",
-    "aviso": "Os valores são faixas de referência do que se cobra no Brasil em 2026, não promessa de ganho. Resultado depende de oferta, setor, execução e tempo.",
-    "degrau_nota": "O degrau é outra régua: mostra quanto de prova e confiança você precisa ter para vender aquele negócio. Por isso a ordem da lista e a da escada não são iguais — é na escada que você descobre por onde entrar.",
+    "aviso": "Os valores sêo faixas de referência do que se cobra no Brasil em 2026, nêo promessa de ganho. Resultado depende de oferta, setor, execuçêo e tempo.",
+    "degrau_nota": "O degrau é outra régua: mostra quanto de prova e confiança você precisa ter para vender aquele negócio. Por isso a ordem da lista e a da escada nêo sêo iguais — é na escada que você descobre por onde entrar.",
     "teste_topo": "Você já está no degrau mais alto: o próximo passo é atender mais empresas ou somar o outro negócio do topo."
   },
   "notas_legenda": [
@@ -105,25 +105,25 @@
         "mer": 1,
         "dur": 3
       },
-      "curta": "O mais falado e o mais difícil de começar: fazer o app ficou fácil, fazer gente pagar todo mês não.",
+      "curta": "O mais falado e o mais difícil de começar: fazer o app ficou fácil, fazer gente pagar todo mês nêo.",
       "texto": [
         "Você constrói um software com ajuda da IA e cobra uma mensalidade para as pessoas usarem. O teto é enorme, dá para crescer com uma equipe pequena, e por isso é o negócio que mais aparece nos vídeos de sucesso.",
-        "O problema é que construir virou a parte barata. Nunca foi tão fácil lançar um aplicativo, e por isso nunca houve tantos disputando a mesma atenção. O negócio de verdade é ser encontrado, convencer a pagar e não deixar cancelar. Quando o uso cresce, segurança e infraestrutura cobram a conta. E um app que é só uma casca por cima de um modelo morre na próxima atualização da plataforma."
+        "O problema é que construir virou a parte barata. Nunca foi têo fácil lançar um aplicativo, e por isso nunca houve tantos disputando a mesma atençêo. O negócio de verdade é ser encontrado, convencer a pagar e nêo deixar cancelar. Quando o uso cresce, segurança e infraestrutura cobram a conta. E um app que é só uma casca por cima de um modelo morre na próxima atualizaçêo da plataforma."
       ],
       "preco": "R$ 29 a R$ 299 por mês por cliente; precisa de centenas de clientes para viver disso.",
       "para_quem": "Quem já tem público, uma empresa de serviço ou caixa para aguentar meses sem receita.",
       "armadilha": "Construir antes de ter quem compre. A maioria dos SaaS que cresce nasceu de um serviço que já vendia.",
       "comecar": [
-        "Venda a solução como serviço feito à mão para 3 clientes",
+        "Venda a soluçêo como serviço feito à mêo para 3 clientes",
         "Anote o que se repete em todos",
-        "Só então transforme a parte repetida em app"
+        "Só entêo transforme a parte repetida em app"
       ],
       "oferta": "Eu resolvo [tarefa] para [tipo de empresa] por uma mensalidade, sem você instalar nada.",
       "kpi": "Clientes pagantes e cancelamentos por mês",
       "rel": [
         {
           "t": "curso",
-          "nome": "Imersão: do zero ao aplicativo com IA",
+          "nome": "Imersêo: do zero ao aplicativo com IA",
           "url": "https://inematds.github.io/vibecode-imersao/",
           "d": "Do protótipo ao produto com IA, passo a passo."
         },
@@ -146,21 +146,21 @@
         "mer": 2,
         "dur": 1
       },
-      "curta": "Barato de começar e bom para aprender, mas visualização sozinha não paga conta.",
+      "curta": "Barato de começar e bom para aprender, mas visualizaçêo sozinha nêo paga conta.",
       "texto": [
-        "Um perfil no YouTube, TikTok ou Instagram em que a IA ajuda a fazer o conteúdo e você não aparece. O custo de entrada é quase zero e dá para testar vários formatos em pouco tempo.",
-        "O dinheiro não vem da visualização, vem de quem quer falar com aquele público: patrocinador, produto próprio, comunidade paga. Conteúdo repetido em massa não é monetizado pelas plataformas, e conteúdo viral sem público definido não atrai ninguém disposto a pagar. Pense primeiro em quem assiste e em quem pagaria para chegar até essa pessoa."
+        "Um perfil no YouTube, TikTok ou Instagram em que a IA ajuda a fazer o conteúdo e você nêo aparece. O custo de entrada é quase zero e dá para testar vários formatos em pouco tempo.",
+        "O dinheiro nêo vem da visualizaçêo, vem de quem quer falar com aquele público: patrocinador, produto próprio, comunidade paga. Conteúdo repetido em massa nêo é monetizado pelas plataformas, e conteúdo viral sem público definido nêo atrai ninguém disposto a pagar. Pense primeiro em quem assiste e em quem pagaria para chegar até essa pessoa."
       ],
-      "preco": "Patrocínio de R$ 300 a R$ 5.000 por publicação quando o público é de nicho e engajado.",
+      "preco": "Patrocínio de R$ 300 a R$ 5.000 por publicaçêo quando o público é de nicho e engajado.",
       "para_quem": "Quem quer aprender a produzir com IA e topa construir audiência por meses antes de ganhar.",
-      "armadilha": "Escolher o tema pelo que viraliza, e não por quem pagaria para falar com aquele público. E a plataforma pode mudar a regra da noite para o dia.",
+      "armadilha": "Escolher o tema pelo que viraliza, e nêo por quem pagaria para falar com aquele público. E a plataforma pode mudar a regra da noite para o dia.",
       "comecar": [
         "Escolha um assunto específico com anunciante claro (finanças, saúde, ferramentas)",
         "Publique 1 vídeo por dia durante 30 dias",
         "Liste 10 marcas que anunciam nesse nicho"
       ],
       "oferta": "Meu canal fala todo dia com [público]; seu produto aparece para eles por [valor].",
-      "kpi": "Seguidores do nicho e valor por publicação patrocinada",
+      "kpi": "Seguidores do nicho e valor por publicaçêo patrocinada",
       "rel": [
         {
           "t": "projeto",
@@ -173,7 +173,7 @@
           "t": "projeto",
           "nome": "clone-viral-hypit",
           "url": "https://inematds.github.io/clone-viral-hypit/guia/",
-          "d": "Descubra o que viraliza no nicho e faça a sua versão."
+          "d": "Descubra o que viraliza no nicho e faça a sua versêo."
         }
       ]
     },
@@ -190,18 +190,18 @@
       },
       "curta": "O melhor lugar para o iniciante começar: rápido, visual e fácil de mostrar. Mas tem teto baixo.",
       "texto": [
-        "Você faz o site de pequenas empresas com ferramentas de IA em uma tarde, em vez de semanas. Dá para montar uma demonstração do site do próprio cliente antes de falar com ele, o que muda a conversa: ele vê pronto antes de pagar.",
-        "Ainda há agências cobrando caro pelo jeito antigo, então dá para entrar com preço menor e entregar mais rápido. O limite é que construtores de site com IA custam poucas dezenas de reais por mês, e o cliente vai descobrir. Use para ganhar ritmo, portfólio e os primeiros clientes, e suba."
+        "Você faz o site de pequenas empresas com ferramentas de IA em uma tarde, em vez de semanas. Dá para montar uma demonstraçêo do site do próprio cliente antes de falar com ele, o que muda a conversa: ele vê pronto antes de pagar.",
+        "Ainda há agências cobrando caro pelo jeito antigo, entêo dá para entrar com preço menor e entregar mais rápido. O limite é que construtores de site com IA custam poucas dezenas de reais por mês, e o cliente vai descobrir. Use para ganhar ritmo, portfólio e os primeiros clientes, e suba."
       ],
-      "preco": "R$ 1.500 a R$ 5.000 por site, mais R$ 100 a R$ 300 por mês de manutenção.",
+      "preco": "R$ 1.500 a R$ 5.000 por site, mais R$ 100 a R$ 300 por mês de manutençêo.",
       "para_quem": "Iniciante total que quer o primeiro cliente rápido e algo visual para mostrar.",
       "armadilha": "Ficar só vendendo site. É difícil passar de alguns milhares de reais por mês.",
       "comecar": [
         "Escolha 10 negócios do seu bairro com site ruim ou sem site",
-        "Faça a demonstração de 3 deles em 20 minutos cada",
+        "Faça a demonstraçêo de 3 deles em 20 minutos cada",
         "Mande o link e ofereça publicar"
       ],
-      "oferta": "Fiz uma versão nova do seu site; se gostar, eu publico esta semana.",
+      "oferta": "Fiz uma versêo nova do seu site; se gostar, eu publico esta semana.",
       "kpi": "Contatos recebidos pelo site por mês",
       "rel": [
         {
@@ -234,11 +234,11 @@
       "curta": "Ótimo para entrar na empresa e ganhar confiança, difícil de ligar a um resultado em dinheiro.",
       "texto": [
         "Você monta num lugar só os agentes, as automações, as ferramentas e o conhecimento da equipe: um assistente que conhece os documentos, os processos e responde no canal que a empresa já usa.",
-        "É uma porta de entrada excelente, porque depois de confiar em você o cliente compra projetos maiores. O ponto fraco é medir. Toda oferta precisa de um número que o dono acompanha (vendas, horas, atendimentos), e uma central genérica não move um número claro. Também só funciona se o dono já acredita em IA; senão a equipe não muda o hábito e você fica sem estudo de caso."
+        "É uma porta de entrada excelente, porque depois de confiar em você o cliente compra projetos maiores. O ponto fraco é medir. Toda oferta precisa de um número que o dono acompanha (vendas, horas, atendimentos), e uma central genérica nêo move um número claro. Também só funciona se o dono já acredita em IA; senêo a equipe nêo muda o hábito e você fica sem estudo de caso."
       ],
-      "preco": "R$ 5.000 a R$ 20.000 na implantação, mais R$ 800 a R$ 3.000 por mês.",
+      "preco": "R$ 5.000 a R$ 20.000 na implantaçêo, mais R$ 800 a R$ 3.000 por mês.",
       "para_quem": "Quem já monta assistentes de IA e automações e tem acesso a donos que gostam de tecnologia.",
-      "armadilha": "Vender a central sem um número ligado a ela. Sem resultado medido, não sai indicação.",
+      "armadilha": "Vender a central sem um número ligado a ela. Sem resultado medido, nêo sai indicaçêo.",
       "comecar": [
         "Escolha um processo com número claro (ex.: tempo de resposta)",
         "Monte a central só para esse processo",
@@ -275,18 +275,18 @@
       },
       "curta": "É o SEO da era do ChatGPT: as empresas já pagam por isso e ainda é cedo, mas é preciso saber provar resultado.",
       "texto": [
-        "Você trabalha para que a marca do cliente seja recomendada quando alguém pergunta algo ao ChatGPT, ao Gemini, ao Claude ou ao Perplexity. É a continuação do SEO (o trabalho de fazer um site aparecer no Google), um mercado que já existe há décadas e que as empresas sabem que precisam pagar.",
+        "Você trabalha para que a marca do cliente seja recomendada quando alguém pergunta algo ao ChatGPT, ao Gemini, ao Claude ou ao Perplexity. É a continuaçêo do SEO (o trabalho de fazer um site aparecer no Google), um mercado que já existe há décadas e que as empresas sabem que precisam pagar.",
         "Quem já faz SEO tem vantagem enorme, porque sabe medir e mostrar resultado. Sem essa base, é difícil provar que a mudança veio do seu trabalho. E as regras de quem aparece nas respostas podem mudar a qualquer momento."
       ],
       "preco": "R$ 2.000 a R$ 6.000 por mês por cliente.",
       "para_quem": "Quem já trabalha com SEO, conteúdo ou marketing digital.",
-      "armadilha": "Prometer posição na resposta da IA. Prometa o trabalho e mostre a evolução medida.",
+      "armadilha": "Prometer posiçêo na resposta da IA. Prometa o trabalho e mostre a evoluçêo medida.",
       "comecar": [
         "Faça 20 perguntas do setor do cliente a 3 IAs e anote quem aparece",
         "Corrija site, dados e páginas que a IA lê",
         "Repita as 20 perguntas depois de 30 dias"
       ],
-      "oferta": "Hoje a IA recomenda seu concorrente quando perguntam por [serviço]. Eu trabalho para mudar isso e mostro a medição todo mês.",
+      "oferta": "Hoje a IA recomenda seu concorrente quando perguntam por [serviço]. Eu trabalho para mudar isso e mostro a mediçêo todo mês.",
       "kpi": "Em quantas das 20 perguntas a marca aparece",
       "rel": [
         {
@@ -300,7 +300,7 @@
           "t": "projeto",
           "nome": "claude-seo",
           "url": "https://inematds.github.io/claude-seo/guia/",
-          "d": "Auditoria técnica e otimização para busca por IA com o Claude Code."
+          "d": "Auditoria técnica e otimizaçêo para busca por IA com o Claude Code."
         }
       ]
     },
@@ -309,16 +309,16 @@
       "pos": 8,
       "emoji": "⚙️",
       "degrau": 2,
-      "nome": "Automação e integração",
+      "nome": "Automaçêo e integraçêo",
       "notas": {
         "tec": 2,
         "mer": 3,
         "dur": 2
       },
-      "curta": "A demanda não para de crescer, mas fluxo pronto virou mercadoria. O valor está em achar o gargalo.",
+      "curta": "A demanda nêo para de crescer, mas fluxo pronto virou mercadoria. O valor está em achar o gargalo.",
       "texto": [
         "Você liga a IA aos sistemas que a empresa já usa: o sistema de clientes (CRM), e-mail, planilha, nota fiscal, WhatsApp. Foi por onde muita gente começou e ainda é onde mais aparece pedido de serviço.",
-        "Só que montar automação está ficando cada vez mais fácil, e muitas empresas já contratam alguém interno para isso. Um fluxo avulso vale pouco. O que vale é descobrir qual gargalo custa mais caro, ligar a correção a um resultado do negócio e cobrar por esse resultado, e isso já é o degrau de consultoria."
+        "Só que montar automaçêo está ficando cada vez mais fácil, e muitas empresas já contratam alguém interno para isso. Um fluxo avulso vale pouco. O que vale é descobrir qual gargalo custa mais caro, ligar a correçêo a um resultado do negócio e cobrar por esse resultado, e isso já é o degrau de consultoria."
       ],
       "preco": "R$ 1.500 a R$ 6.000 por fluxo; mais quando cobrado pelo resultado.",
       "para_quem": "Quem gosta de lógica e ferramentas e quer serviço com demanda constante.",
@@ -333,7 +333,7 @@
       "rel": [
         {
           "t": "curso",
-          "nome": "Fundamentos de automação com n8n",
+          "nome": "Fundamentos de automaçêo com n8n",
           "url": "https://inematds.github.io/N8Nb/",
           "d": "Monte automações ligando seus sistemas, passo a passo."
         },
@@ -363,7 +363,7 @@
       ],
       "preco": "R$ 3.000 por meio período a R$ 15.000 por dia inteiro com turma grande.",
       "para_quem": "Quem gosta de explicar, fala bem em público e já usa IA no próprio trabalho.",
-      "armadilha": "Workshop genérico de \"ChatGPT para iniciantes\". Leve os casos da empresa, senão ninguém usa no dia seguinte.",
+      "armadilha": "Workshop genérico de \"ChatGPT para iniciantes\". Leve os casos da empresa, senêo ninguém usa no dia seguinte.",
       "comecar": [
         "Monte uma oficina de 3 horas com 5 usos reais para um setor",
         "Faça a primeira de graça ou a preço baixo em troca de depoimento",
@@ -400,14 +400,14 @@
       "curta": "IA que atende WhatsApp, telefone e site, marca horário e passa para humano. No Brasil, o WhatsApp faz esse negócio subir na lista.",
       "texto": [
         "A IA responde mensagens, telefone e o chat do site, tira dúvidas, marca horário e chama uma pessoa quando precisa. É fácil explicar o retorno: basta o dono contar quantas mensagens e ligações ficaram sem resposta no último mês, e para clínica, oficina ou escritório cada uma delas pode ser um cliente perdido.",
-        "No Brasil, onde quase tudo passa pelo WhatsApp, a dor é ainda mais visível. O risco é a durabilidade: os sistemas de agenda e de atendimento que essas empresas já pagam estão colocando IA própria. Quem ganha é quem conhece o setor e cuida da configuração, das regras e do acompanhamento."
+        "No Brasil, onde quase tudo passa pelo WhatsApp, a dor é ainda mais visível. O risco é a durabilidade: os sistemas de agenda e de atendimento que essas empresas já pagam estêo colocando IA própria. Quem ganha é quem conhece o setor e cuida da configuraçêo, das regras e do acompanhamento."
       ],
-      "preco": "R$ 2.000 a R$ 8.000 na implantação, mais R$ 500 a R$ 2.000 por mês.",
+      "preco": "R$ 2.000 a R$ 8.000 na implantaçêo, mais R$ 500 a R$ 2.000 por mês.",
       "para_quem": "Quem quer serviço com mensalidade e resultado fácil de mostrar ao dono.",
-      "armadilha": "Vender a mesma IA genérica para todo mundo: o sistema que o cliente já usa vai oferecer igual e mais barato. E em clínica, dado de saúde é sensível: use ferramenta com contrato de proteção de dados e passe as perguntas clínicas para uma pessoa.",
+      "armadilha": "Vender a mesma IA genérica para todo mundo: o sistema que o cliente já usa vai oferecer igual e mais barato. E em clínica, dado de saúde é sensível: use ferramenta com contrato de proteçêo de dados e passe as perguntas clínicas para uma pessoa.",
       "comecar": [
-        "Escolha um setor (clínica, oficina, salão)",
-        "Monte a demonstração com as perguntas reais desse setor",
+        "Escolha um setor (clínica, oficina, salêo)",
+        "Monte a demonstraçêo com as perguntas reais desse setor",
         "Mostre ao dono quantas mensagens ficaram sem resposta no último mês"
       ],
       "oferta": "Sua clínica responde toda mensagem, até às 22 h: a IA marca o horário e chama você quando precisa.",
@@ -448,8 +448,8 @@
       },
       "curta": "Anúncios, vídeos e carrosséis para marcas. Qualquer um aperta \"gerar\"; o cliente paga por gosto e resultado.",
       "texto": [
-        "Você produz anúncios, comerciais, carrosséis e edição de vídeo para marcas com IA. Uma pessoa faz hoje o que pedia uma equipe e equipamento caro.",
-        "O outro lado é que qualquer um aperta o botão de gerar, inclusive dentro das próprias ferramentas de anúncio, e o preço por peça está caindo. O cliente paga por gosto, por saber qual modelo serve para qual público e por usar os números de cada anúncio para fazer o próximo melhor. Se os seus anúncios vendem, o cliente não sai."
+        "Você produz anúncios, comerciais, carrosséis e ediçêo de vídeo para marcas com IA. Uma pessoa faz hoje o que pedia uma equipe e equipamento caro.",
+        "O outro lado é que qualquer um aperta o botêo de gerar, inclusive dentro das próprias ferramentas de anúncio, e o preço por peça está caindo. O cliente paga por gosto, por saber qual modelo serve para qual público e por usar os números de cada anúncio para fazer o próximo melhor. Se os seus anúncios vendem, o cliente nêo sai."
       ],
       "preco": "R$ 2.000 a R$ 8.000 por mês por marca, em pacote de peças.",
       "para_quem": "Quem tem olho para imagem, gosta de vídeo e quer acompanhar resultado de anúncio.",
@@ -459,7 +459,7 @@
         "Ofereça um pacote de teste de 10 peças",
         "Mostre o resultado de cada peça e ajuste a próxima"
       ],
-      "oferta": "Todo mês você recebe [N] anúncios novos, e eu troco os que não vendem pelos que vendem.",
+      "oferta": "Todo mês você recebe [N] anúncios novos, e eu troco os que nêo vendem pelos que vendem.",
       "kpi": "Custo por venda ou por contato das campanhas",
       "rel": [
         {
@@ -477,9 +477,9 @@
         },
         {
           "t": "curso",
-          "nome": "Monetização para criadores",
+          "nome": "Monetizaçêo para criadores",
           "url": "https://inematds.github.io/curso-monetizacao-criadores/",
-          "d": "Orçamento, pacotes e portfólio para vender produção."
+          "d": "Orçamento, pacotes e portfólio para vender produçêo."
         }
       ]
     },
@@ -488,7 +488,7 @@
       "pos": 4,
       "emoji": "🎯",
       "degrau": 3,
-      "nome": "Geração de clientes com IA",
+      "nome": "Geraçêo de clientes com IA",
       "notas": {
         "tec": 4,
         "mer": 3,
@@ -496,16 +496,16 @@
       },
       "curta": "O resultado mais claro da lista: mais contatos, mais vendas. Quando os contatos viram vendas, o cliente dificilmente cancela.",
       "texto": [
-        "Você usa IA para encontrar empresas e pessoas com sinal de compra (uma vaga aberta, uma loja nova, uma expansão), completar os dados de contato, personalizar a abordagem e testar muito mais mensagens do que uma equipe humana conseguiria. Entrega reuniões ou contatos interessados de verdade para o cliente.",
-        "É o negócio mais \"grudento\": se você manda clientes e o cliente ganha dinheiro com eles, ele dificilmente cancela. O número é o mais fácil de medir. A condição é dura: você precisa gerar os próprios clientes primeiro, senão ninguém acredita que você gera os dos outros. Quem já tem agência de prospecção e coloca IA por cima sai na frente."
+        "Você usa IA para encontrar empresas e pessoas com sinal de compra (uma vaga aberta, uma loja nova, uma expansêo), completar os dados de contato, personalizar a abordagem e testar muito mais mensagens do que uma equipe humana conseguiria. Entrega reuniões ou contatos interessados de verdade para o cliente.",
+        "É o negócio mais \"grudento\": se você manda clientes e o cliente ganha dinheiro com eles, ele dificilmente cancela. O número é o mais fácil de medir. A condiçêo é dura: você precisa gerar os próprios clientes primeiro, senêo ninguém acredita que você gera os dos outros. Quem já tem agência de prospecçêo e coloca IA por cima sai na frente."
       ],
-      "preco": "R$ 3.000 a R$ 10.000 por mês, ou valor por reunião marcada.",
+      "preco": "R$ 3.000 a R$ 10.000 por mês, ou valor por reuniêo marcada.",
       "para_quem": "Quem gosta de vendas, números e testes, e topa provar o método em si mesmo.",
-      "armadilha": "Disparo em massa sem critério: faz o e-mail e o WhatsApp do cliente caírem no spam e queima a reputação dele. Aborde só por canais comerciais públicos, diga quem você é, ofereça a opção de não receber mais e não compre listas de contatos (LGPD).",
+      "armadilha": "Disparo em massa sem critério: faz o e-mail e o WhatsApp do cliente caírem no spam e queima a reputaçêo dele. Aborde só por canais comerciais públicos, diga quem você é, ofereça a opçêo de nêo receber mais e nêo compre listas de contatos (LGPD).",
       "comecar": [
-        "Use a sua própria prospecção para conseguir os seus 3 primeiros clientes",
-        "Escolha um setor e um sinal de compra (vaga aberta, loja nova, expansão)",
-        "Ofereça 30 dias pagos por reunião marcada"
+        "Use a sua própria prospecçêo para conseguir os seus 3 primeiros clientes",
+        "Escolha um setor e um sinal de compra (vaga aberta, loja nova, expansêo)",
+        "Ofereça 30 dias pagos por reuniêo marcada"
       ],
       "oferta": "Eu busco reuniões com [tipo de cliente] para a sua agenda, e você paga pelas que acontecerem.",
       "kpi": "Reuniões marcadas e vendas fechadas por mês",
@@ -531,7 +531,7 @@
       "pos": 3,
       "emoji": "🎙️",
       "degrau": 4,
-      "nome": "Educação e marca pessoal",
+      "nome": "Educaçêo e marca pessoal",
       "notas": {
         "tec": 3,
         "mer": 3,
@@ -540,7 +540,7 @@
       "curta": "O mais durável de todos: quem confia em você segue você quando a ferramenta muda. Mas leva anos.",
       "texto": [
         "Cursos, comunidade, newsletter e vídeos, de preferência com o seu rosto e a sua voz. Você precisa estar no dia a dia do assunto para ensinar, ou pelo menos se sair bem diante da câmera. A concorrência cresce, mas o público que quer aprender também.",
-        "É o negócio mais durável, porque as pessoas investem em você e não numa ferramenta: quando a tecnologia muda, você muda junto e elas continuam. O problema é a velocidade. Audiência leva anos, e a confiança vem da prova. Por isso o caminho comum é fazer serviço e consultoria antes e usar a marca depois para lançar os outros negócios."
+        "É o negócio mais durável, porque as pessoas investem em você e nêo numa ferramenta: quando a tecnologia muda, você muda junto e elas continuam. O problema é a velocidade. Audiência leva anos, e a confiança vem da prova. Por isso o caminho comum é fazer serviço e consultoria antes e usar a marca depois para lançar os outros negócios."
       ],
       "preco": "De curso avulso a assinatura de comunidade; depende do tamanho e da confiança do público.",
       "para_quem": "Quem já tem prática para mostrar, gosta de ensinar e aguenta construir aos poucos.",
@@ -581,19 +581,19 @@
       },
       "curta": "Você é o médico: entende como a empresa funciona, acha o gargalo e receita onde a IA economiza mais.",
       "texto": [
-        "Você entra na empresa, entende o processo, encontra o gargalo e indica onde a IA economiza mais tempo ou dinheiro. A correção fica mais barata a cada mês; o diagnóstico continua valendo. E existe a parte humana que nenhuma IA resolve: convencer a equipe, definir regras de uso, cuidar da mudança de hábito.",
-        "Implantar IA de verdade numa empresa dá trabalho, e é nessa implantação que está a maior parte do valor. A consultoria paga mais rápido que a educação e abre espaço para os projetos de automação, atendimento e treinamento."
+        "Você entra na empresa, entende o processo, encontra o gargalo e indica onde a IA economiza mais tempo ou dinheiro. A correçêo fica mais barata a cada mês; o diagnóstico continua valendo. E existe a parte humana que nenhuma IA resolve: convencer a equipe, definir regras de uso, cuidar da mudança de hábito.",
+        "Implantar IA de verdade numa empresa dá trabalho, e é nessa implantaçêo que está a maior parte do valor. A consultoria paga mais rápido que a educaçêo e abre espaço para os projetos de automaçêo, atendimento e treinamento."
       ],
-      "preco": "Diagnóstico de R$ 3.000 a R$ 30.000, mais a implantação.",
+      "preco": "Diagnóstico de R$ 3.000 a R$ 30.000, mais a implantaçêo.",
       "para_quem": "Quem entende de negócio, faz boas perguntas e já entregou alguns projetos com IA.",
-      "armadilha": "Entregar um relatório bonito e ir embora. O cliente paga pela mudança, não pelo PDF.",
+      "armadilha": "Entregar um relatório bonito e ir embora. O cliente paga pela mudança, nêo pelo PDF.",
       "comecar": [
         "Ofereça um diagnóstico de 1 dia com preço fechado",
         "Entregue 3 oportunidades com economia estimada em reais",
         "Proponha implantar a primeira com meta medida"
       ],
       "oferta": "Em uma semana eu mostro onde a IA economiza mais na sua empresa, em reais, e implanto a primeira.",
-      "kpi": "Reais economizados ou ganhos por mês após a implantação",
+      "kpi": "Reais economizados ou ganhos por mês após a implantaçêo",
       "rel": [
         {
           "t": "curso",
@@ -605,7 +605,7 @@
           "t": "curso",
           "nome": "Consultoria de IA: do diagnóstico à entrega",
           "url": "https://inematds.github.io/formacao-vendas-ia-consultoria/",
-          "d": "Diagnóstico, desenho de solução, preço, entrega e crescimento."
+          "d": "Diagnóstico, desenho de soluçêo, preço, entrega e crescimento."
         },
         {
           "t": "projeto",
@@ -630,10 +630,10 @@
       "curta": "O topo: responder pela estratégia de IA de uma empresa, ou de várias ao mesmo tempo.",
       "texto": [
         "Há dois caminhos igualmente bons. Virar a pessoa de IA dentro da empresa em que você já trabalha e responder pela estratégia e pelos resultados. Ou trabalhar como diretor fracionado, atendendo poucas empresas ao mesmo tempo, algumas horas por semana cada. Esse costuma ser o passo natural de quem fez consultoria.",
-        "Cada vez mais empresas querem alguém que responda pela IA, e quem junta conhecimento de IA com visão de negócio tende a ser mais valorizado. Exige saber o suficiente para nunca ser pego de surpresa e ter postura de executivo. Quanto mais a IA avança, mais valioso fica quem decide como usá-la."
+        "Cada vez mais empresas querem alguém que responda pela IA, e quem junta conhecimento de IA com visêo de negócio tende a ser mais valorizado. Exige saber o suficiente para nunca ser pego de surpresa e ter postura de executivo. Quanto mais a IA avança, mais valioso fica quem decide como usá-la."
       ],
       "preco": "Fracionado: R$ 8.000 a R$ 25.000 por mês por empresa. Interno: salário de diretoria.",
-      "para_quem": "Quem já tem experiência de gestão ou consultoria e confiança de donos e diretores.",
+      "para_quem": "Quem já tem experiência de gestêo ou consultoria e confiança de donos e diretores.",
       "armadilha": "Querer o cargo sem a prova. Ele vem depois de resultados medidos em outras empresas.",
       "comecar": [
         "Escolha 1 empresa onde você já tem confiança",
@@ -675,7 +675,7 @@
       "emoji": "🔧",
       "nome": "Resolve uma dor",
       "vende": "Você vende um resultado do dia a dia",
-      "d": "Atendimento, automação, peças criativas, busca por IA e aplicativos. Mensalidade e número fácil de mostrar, mas exige mais técnica ou caixa.",
+      "d": "Atendimento, automaçêo, peças criativas, busca por IA e aplicativos. Mensalidade e número fácil de mostrar, mas exige mais técnica ou caixa.",
       "ids": [
         "n06",
         "n08",
@@ -690,7 +690,7 @@
       "emoji": "🩺",
       "nome": "Ensina e diagnostica",
       "vende": "Você vende confiança e diagnóstico",
-      "d": "Workshop, consultoria e geração de clientes. Paga melhor e abre os projetos grandes.",
+      "d": "Workshop, consultoria e geraçêo de clientes. Paga melhor e abre os projetos grandes.",
       "ids": [
         "n07",
         "n02",
@@ -701,7 +701,7 @@
       "n": 4,
       "emoji": "🧭",
       "nome": "Vende o julgamento",
-      "vende": "Você vende a sua decisão",
+      "vende": "Você vende a sua decisêo",
       "d": "Diretor de IA e marca pessoal. Mais lento de chegar, mais difícil de substituir.",
       "ids": [
         "n01",
@@ -754,7 +754,7 @@
           }
         },
         {
-          "t": "Monto automação e configuro ferramentas",
+          "t": "Monto automaçêo e configuro ferramentas",
           "s": {
             "n08": 3,
             "n06": 2,
@@ -804,7 +804,7 @@
       "p": "Você tem público (seguidores, lista, grupo)?",
       "op": [
         {
-          "t": "Não",
+          "t": "Nêo",
           "s": {
             "n11": 1,
             "n06": 1,
@@ -917,7 +917,7 @@
         },
         {
           "d": 3,
-          "t": "Diagnóstico das faltas e do tempo de recepção, com meta de reduzir faltas"
+          "t": "Diagnóstico das faltas e do tempo de recepçêo, com meta de reduzir faltas"
         },
         {
           "d": 4,
@@ -936,7 +936,7 @@
         },
         {
           "d": 2,
-          "t": "Automação que lê os documentos do cliente e organiza para o lançamento"
+          "t": "Automaçêo que lê os documentos do cliente e organiza para o lançamento"
         },
         {
           "d": 3,
@@ -963,11 +963,11 @@
         },
         {
           "d": 3,
-          "t": "Geração de proprietários com imóvel para vender, por sinais públicos"
+          "t": "Geraçêo de proprietários com imóvel para vender, por sinais públicos"
         },
         {
           "d": 4,
-          "t": "Estratégia de IA da imobiliária, da captação ao pós-venda"
+          "t": "Estratégia de IA da imobiliária, da captaçêo ao pós-venda"
         }
       ]
     },
@@ -978,7 +978,7 @@
       "ofertas": [
         {
           "d": 1,
-          "t": "Site por área de atuação, preparado para aparecer nas respostas da IA"
+          "t": "Site por área de atuaçêo, preparado para aparecer nas respostas da IA"
         },
         {
           "d": 2,
@@ -1021,11 +1021,11 @@
   "plano": [
     {
       "t": "Semana 1",
-      "d": "Escolha um negócio e um setor. Monte a demonstração com o que é público do cliente (site, redes, cardápio) ou com dados de exemplo, nunca com dados privados sem autorização."
+      "d": "Escolha um negócio e um setor. Monte a demonstraçêo com o que é público do cliente (site, redes, cardápio) ou com dados de exemplo, nunca com dados privados sem autorizaçêo."
     },
     {
       "t": "Semanas 2 a 4",
-      "d": "Mostre a demonstração a 20 empresas do setor. Feche o primeiro cliente, mesmo barato, em troca de depoimento e números."
+      "d": "Mostre a demonstraçêo a 20 empresas do setor. Feche o primeiro cliente, mesmo barato, em troca de depoimento e números."
     },
     {
       "t": "Mês 2",

@@ -39,7 +39,7 @@ Cada día aparece un nuevo negocio que puedes iniciar con inteligencia artificia
 
 ## El proceso, de principio a fin
 
-1. 🧠 Sessão com o Nei: escolher os negócios, as notas e escrever `conteudo/pt.json`.
+1. 🧠 Sessêo com o Nei: escolher os negócios, as notas e escrever `conteudo/pt.json`.
 2. 🧠 Descrever as cenas em `conteudo/imagens.json`.
 3. ⚙️ `scripts/gerar-imagens.sh` — Codex gera as 13 imagens (4 em paralelo).
 4. ⚙️ `scripts/traduzir.sh` — `inema-traduz` traduz para EN e ES e confere a estrutura.
