@@ -7,7 +7,7 @@ import json, html, pathlib, sys
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
 SLUG = "negocios-com-ia"
 REPO = f"https://github.com/linnoff88-dev/{SLUG}"
-BASE = f"https://linnoff88-dev.github.io/arckhe-{SLUG}/guia/"
+BASE = f"https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-{SLUG}/guia/"
 LANGS = {"pt": ("pt-BR", ""), "en": ("en", "en"), "es": ("es", "es")}
 E = html.escape
 CSS = (RAIZ / "scripts/base.css").read_text() + r"""
@@ -211,7 +211,7 @@ def ranking(c, lang):
     <span class="chip">{E(ui["hero_chip"])}</span>
     <h1>{ui["hero_titulo"]}</h1>
     <p class="lead">{E(ui["hero_lead"])}</p>
-    <div class="cta"><a class="btn" href="#lista">{E(ui["cta1"])}</a><a class="btn ghost" href="escada/#teste">{E(ui["cta2"])}</a><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-{SLUG}/videos/">▶ {E(ui["cta_video"])}</a></div>
+    <div class="cta"><a class="btn" href="#lista">{E(ui["cta1"])}</a><a class="btn ghost" href="escada/#teste">{E(ui["cta2"])}</a><a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-{SLUG}/videos/">▶ {E(ui["cta_video"])}</a></div>
   </div>
   <figure><img src="{a}/banner{suf}.jpg" alt="{E(ui["hero_alt"])}" width="1400" height="788"></figure>
 </div></header>

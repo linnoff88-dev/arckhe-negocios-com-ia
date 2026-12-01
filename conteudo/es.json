@@ -124,13 +124,13 @@
     {
      "t": "curso",
      "nome": "Inmersión: de cero a la aplicación con IA",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Del prototipo al producto con IA, paso a paso."
     },
     {
      "t": "projeto",
      "nome": "ARCKHÉ-business-discovery",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Agentes que comprueban si hay compradores para la idea antes de que la construyas."
     }
    ]
@@ -165,14 +165,14 @@
     {
      "t": "projeto",
      "nome": "video-sem-rosto",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Video 16:9 sin cámara ni avatar, con voz local.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "clone-viral-hypit",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Descubre qué se vuelve viral en el nicho y crea tu propia versión."
     }
    ]
@@ -207,14 +207,14 @@
     {
      "t": "projeto",
      "nome": "site-inspirado",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Las referencias se convierten en estilo, imágenes y un sitio listo para mostrar.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "ARCKHÉseo-metodo",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Haz que el sitio de tu cliente aparezca en Google y en las búsquedas con IA.",
      "i18n": true
     }
@@ -250,13 +250,13 @@
     {
      "t": "projeto",
      "nome": "ARCKHÉ-agent-runtime",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Base para ejecutar los asistentes de la empresa en un solo lugar."
     },
     {
      "t": "projeto",
      "nome": "claude-escritorio",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "El asistente que trabaja con los archivos de la oficina.",
      "i18n": true
     }
@@ -292,14 +292,14 @@
     {
      "t": "projeto",
      "nome": "ARCKHÉseo-metodo",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Método SEO + GEO para Google, Bing y las búsquedas con IA.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "claude-seo",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Auditoría técnica y optimización para búsquedas con IA con Claude Code."
     }
    ]
@@ -334,13 +334,13 @@
     {
      "t": "curso",
      "nome": "Fundamentos de automatización con n8n",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Crea automatizaciones conectando tus sistemas, paso a paso."
     },
     {
      "t": "projeto",
      "nome": "raio-x-margem",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Encuentra dónde pierde dinero el negocio y muéstralo en reales."
     }
    ]
@@ -375,13 +375,13 @@
     {
      "t": "curso",
      "nome": "PHA 2030 — personas preparadas para la IA",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Prepara a personas y empresas para adoptar la IA con criterio."
     },
     {
      "t": "curso",
      "nome": "Crea tu método",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Convierte lo que sabes en un método que puedas enseñar."
     }
    ]
@@ -416,21 +416,21 @@
     {
      "t": "projeto",
      "nome": "atende-clinica",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Atención con IA para clínicas: agenda, preguntas y seguimiento.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "El contacto de WhatsApp llega de inmediato al colaborador disponible.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-academia",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Gimnasio: planes, clases con cupos y registro por WhatsApp."
     }
    ]
@@ -465,20 +465,20 @@
     {
      "t": "projeto",
      "nome": "carrossel-ARCKHÉ",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Un guion se convierte en carruseles e historias listos para publicar.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "video-codigo",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Video creado con código y voz local, sin generadores de pago."
     },
     {
      "t": "curso",
      "nome": "Monetización para creadores",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Presupuestos, paquetes y portafolio para vender servicios de producción."
     }
    ]
@@ -513,14 +513,14 @@
     {
      "t": "projeto",
      "nome": "prospeccao-por-sinais",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Encuentra quién muestra señales de compra y contáctalo en el momento oportuno.",
      "i18n": true
     },
     {
      "t": "projeto",
      "nome": "atende-leads",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Cada contacto que llega recibe atención de inmediato.",
      "i18n": true
     }
@@ -556,13 +556,13 @@
     {
      "t": "curso",
      "nome": "Crea tu método",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Organiza lo que sabes en un método con nombre propio."
     },
     {
      "t": "projeto",
      "nome": "carrossel-ARCKHÉ",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Publica con constancia sin pasar el día diseñando.",
      "i18n": true
     }
@@ -598,19 +598,19 @@
     {
      "t": "curso",
      "nome": "Mapa del Cliente (método DICA)",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Forma consultores de IA para pequeñas empresas."
     },
     {
      "t": "curso",
      "nome": "Consultoría de IA: del diagnóstico a la entrega",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Diagnóstico, diseño de soluciones, precio, entrega y crecimiento."
     },
     {
      "t": "projeto",
      "nome": "empresa-de-ia",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Kit para llevar IA a pequeñas y medianas empresas.",
      "i18n": true
     }
@@ -646,13 +646,13 @@
     {
      "t": "curso",
      "nome": "Claude como gestor de agentes",
-     "url": "https://linnoff88-dev.github.io/arckhe-/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/",
      "d": "Coordina varios agentes y equipos desde una sola pantalla."
     },
     {
      "t": "projeto",
      "nome": "ARCKHÉ-business-discovery",
-     "url": "https://linnoff88-dev.github.io/arckhe-/guia/",
+     "url": "https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/",
      "d": "Agentes que descubren y validan oportunidades de negocio."
     }
    ]

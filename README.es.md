@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Negocios con IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/es/)
+[![Negocios con IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/es/)
 
 ## Qué es
 
@@ -10,9 +10,9 @@ Cada día aparece un nuevo negocio que puedes iniciar con inteligencia artificia
 
 ## 📖 Página
 
-- Ranking de los 13 negocios: **https://linnoff88-dev.github.io/arckhe-/guia/es/**
-- Video (16:9 y short, en portugués): **https://linnoff88-dev.github.io/arckhe-/videos/**
-- Escalera, test y plan de 90 días: **https://linnoff88-dev.github.io/arckhe-/guia/es/escada/**
+- Ranking de los 13 negocios: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/es/**
+- Video (16:9 y short, en portugués): **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/videos/**
+- Escalera, test y plan de 90 días: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/es/escada/**
 
 (Exigencia técnica / Espacio en el mercado / Durabilidad y crecimiento)
 

@@ -1,63 +1,50 @@
-ï»¿# NegêÂ³cios com IA: os 13 do pior ao melhor ê¢â¬â e por onde comeêÂ§ar
+# Negócios com IA: os 13 do pior ao melhor — e por onde começar
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![Negócios com IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+## O que é
 
-[![NegêÂ³cios com IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
+Todo dia aparece um negócio novo para abrir com inteligência artificial, e escolher ficou mais difícil do que construir. Esta página avalia treze deles com três notas de 1 a 5: quanto conhecimento técnico você precisa para entregar algo que alguém pague, quanto espaço existe no mercado (mais compradores do que vendedores) e quanto o negócio dura e cresce sem ser engolido por uma plataforma. A lista vai do pior ao melhor negócio para construir no longo prazo. Isso não é o mesmo que o melhor para começar: o 1º lugar exige experiência que ninguém tem no primeiro dia, e alguns negócios do fim da lista são ótimos para dar o primeiro passo. A regra que aparece no fim é simples: embaixo você vende o que constrói, que fica mais barato a cada mês; em cima você vende o seu julgamento, que fica mais valioso. Por isso a segunda parte é uma escada de quatro degraus, com um teste de 6 perguntas para achar o seu, a oferta pronta de cada negócio, exemplos por setor e um plano de 90 dias. Os valores em reais são faixas de referência do que se cobra, não promessa de ganho.
 
-## O que êÂ©
+## 📖 Página
 
-Todo dia aparece um negêÂ³cio novo para abrir com inteligêÂªncia artificial, e escolher ficou mais difêÂ­cil do que construir. Esta pêÂ¡gina avalia treze deles com trêÂªs notas de 1 a 5: quanto conhecimento têÂ©cnico vocêÂª precisa para entregar algo que alguêÂ©m pague, quanto espaêÂ§o existe no mercado (mais compradores do que vendedores) e quanto o negêÂ³cio dura e cresce sem ser engolido por uma plataforma. A lista vai do pior ao melhor negêÂ³cio para construir no longo prazo. Isso nêÂ£o êÂ© o mesmo que o melhor para comeêÂ§ar: o 1êÂº lugar exige experiêÂªncia que ninguêÂ©m tem no primeiro dia, e alguns negêÂ³cios do fim da lista sêÂ£o êÂ³timos para dar o primeiro passo. A regra que aparece no fim êÂ© simples: embaixo vocêÂª vende o que constrêÂ³i, que fica mais barato a cada mêÂªs; em cima vocêÂª vende o seu julgamento, que fica mais valioso. Por isso a segunda parte êÂ© uma escada de quatro degraus, com um teste de 6 perguntas para achar o seu, a oferta pronta de cada negêÂ³cio, exemplos por setor e um plano de 90 dias. Os valores em reais sêÂ£o faixas de referêÂªncia do que se cobra, nêÂ£o promessa de ganho.
+- Ranking dos 13 negócios: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/**
+- Escada, teste e plano de 90 dias: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/escada/**
+- Vídeo (16:9 e short): **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/videos/**
 
-## ê°Å¸ââ PêÂ¡gina
+(Exige técnica / Espaço no mercado / Dura e cresce)
 
-- Ranking dos 13 negêÂ³cios: **https://linnoff88-dev.github.io/arckhe-/guia/**
-- Escada, teste e plano de 90 dias: **https://linnoff88-dev.github.io/arckhe-/guia/escada/**
-- VêÂ­deo (16:9 e short): **https://linnoff88-dev.github.io/arckhe-/videos/**
+13. 📱 **Aplicativo por assinatura com IA (SaaS)** — 4/1/3
+12. 🎬 **Canal sem rosto feito com IA** — 2/2/1
+11. 🌐 **Sites para empresas feitos com IA** — 1/2/1
+10. 🧩 **Central de IA da empresa** — 3/4/2
+9. 🔎 **Aparecer nas respostas da IA (GEO)** — 2/3/2
+8. ⚙️ **Automação e integração** — 2/3/2
+7. 🎓 **Workshops de IA para equipes** — 3/3/3
+6. 📞 **Atendente e recepcionista com IA** — 3/4/2
+5. 🎨 **Estúdio criativo com IA** — 3/4/3
+4. 🎯 **Geração de clientes (leads) com IA** — 4/3/5
+3. 🎙️ **Educação e marca pessoal** — 3/3/5
+2. 🩺 **Consultoria e diagnóstico de IA** — 3/4/4
+1. 🧭 **Diretor de IA (na empresa ou fracionado)** — 4/5/5
 
-(Exige têÂ©cnica / EspaêÂ§o no mercado / Dura e cresce)
+## Como está organizado
 
-13. ê°Å¸âÂ± **Aplicativo por assinatura com IA (SaaS)** ê¢â¬â 4/1/3
-12. ê°Å¸Å½Â¬ **Canal sem rosto feito com IA** ê¢â¬â 2/2/1
-11. ê°Å¸ÅÂ **Sites para empresas feitos com IA** ê¢â¬â 1/2/1
-10. ê°Å¸Â§Â© **Central de IA da empresa** ê¢â¬â 3/4/2
-9. ê°Å¸âÅ½ **Aparecer nas respostas da IA (GEO)** ê¢â¬â 2/3/2
-8. ê¢Å¡â¢ê¯Â¸Â **AutomaêÂ§êÂ£o e integraêÂ§êÂ£o** ê¢â¬â 2/3/2
-7. ê°Å¸Å½â **Workshops de IA para equipes** ê¢â¬â 3/3/3
-6. ê°Å¸âÅ¾ **Atendente e recepcionista com IA** ê¢â¬â 3/4/2
-5. ê°Å¸Å½Â¨ **EstêÂºdio criativo com IA** ê¢â¬â 3/4/3
-4. ê°Å¸Å½Â¯ **GeraêÂ§êÂ£o de clientes (leads) com IA** ê¢â¬â 4/3/5
-3. ê°Å¸Å½â¢ê¯Â¸Â **EducaêÂ§êÂ£o e marca pessoal** ê¢â¬â 3/3/5
-2. ê°Å¸Â©Âº **Consultoria e diagnêÂ³stico de IA** ê¢â¬â 3/4/4
-1. ê°Å¸Â§Â­ **Diretor de IA (na empresa ou fracionado)** ê¢â¬â 4/5/5
+- `conteudo/pt.json` (+ `en.json`, `es.json`) — negócios, notas, degraus, teste, setores, plano.
+- `conteudo/imagens.json` + `scripts/gerar-imagens.sh` — imagens (Codex image_gen).
+- `scripts/traduzir.sh` — EN/ES pelo tradutor central `arckhe-traduz`.
+- `scripts/build.py` — gera `guia/`, `guia/escada/` e `en/`, `es/`.
 
-## Como estêÂ¡ organizado
+## O processo, do início ao fim
 
-- `conteudo/pt.json` (+ `en.json`, `es.json`) ê¢â¬â negêÂ³cios, notas, degraus, teste, setores, plano.
-- `conteudo/imagens.json` + `scripts/gerar-imagens.sh` ê¢â¬â imagens (Codex image_gen).
-- `scripts/traduzir.sh` ê¢â¬â EN/ES pelo tradutor central `ARCKHÉ-traduz`.
-- `scripts/build.py` ê¢â¬â gera `guia/`, `guia/escada/` e `en/`, `es/`.
-
-## O processo, do inêÂ­cio ao fim
-
-1. ê°Å¸Â§Â  SessêÂ£o com o Nei: escolher os negêÂ³cios, as notas e escrever `conteudo/pt.json`.
-2. ê°Å¸Â§Â  Descrever as cenas em `conteudo/imagens.json`.
-3. ê¢Å¡â¢ê¯Â¸Â `scripts/gerar-imagens.sh` ê¢â¬â Codex gera as 13 imagens (4 em paralelo).
-4. ê¢Å¡â¢ê¯Â¸Â `scripts/traduzir.sh` ê¢â¬â `ARCKHÉ-traduz` traduz para EN e ES e confere a estrutura.
-5. ê¢Å¡â¢ê¯Â¸Â `gerar-banner.sh` (skill projetos-landing-guia) ê¢â¬â banners live e grade PT/EN/ES.
-6. ê¢Å¡â¢ê¯Â¸Â `python3 scripts/build.py` ê¢â¬â monta ranking e escada nos 3 idiomas.
-7. ê°Å¸Â§Â  Conferir no navegador (360 px a 1920 px, teste e abas) e `git push` (GitHub Pages).
-8. ê°Å¸Â¤â Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estêÂºdio HeyGen) ê¢â â lives1 + Metricool linnoff88-dev.
-9. ê°Å¸Â§Â  Portal (ARCKHÉ AI), êÂ¡rea no eventos e têÂ³pico no Telegram ARCKHÉ.IA.
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+1. 🧠 Sessão com o Nei: escolher os negócios, as notas e escrever `conteudo/pt.json`.
+2. 🧠 Descrever as cenas em `conteudo/imagens.json`.
+3. ⚙️ `scripts/gerar-imagens.sh` — Codex gera as 13 imagens (4 em paralelo).
+4. ⚙️ `scripts/traduzir.sh` — `arckhe-traduz` traduz para EN e ES e confere a estrutura.
+5. ⚙️ `gerar-banner.sh` (skill projetos-landing-guia) — banners live e grade PT/EN/ES.
+6. ⚙️ `python3 scripts/build.py` — monta ranking e escada nos 3 idiomas.
+7. 🧠 Conferir no navegador (360 px a 1920 px, teste e abas) e `git push` (GitHub Pages).
+8. 🤖 Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estúdio HeyGen) → lives1 + Metricool linnoff88-dev.
+9. 🧠 Portal (https://linnoff88-dev.github.io/arckhe-negocios-com-ia), área no eventos e tópico no Telegram ARCKHÉ AI.IA.

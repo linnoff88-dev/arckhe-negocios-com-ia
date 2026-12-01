@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![AI Businesses](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/en/)
+[![AI Businesses](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/en/)
 
 ## What it is
 
@@ -10,9 +10,9 @@ Every day, a new business idea built around artificial intelligence appears, and
 
 ## 📖 Page
 
-- Ranking of the 13 businesses: **https://linnoff88-dev.github.io/arckhe-/guia/en/**
-- Video (16:9 and short, in Portuguese): **https://linnoff88-dev.github.io/arckhe-/videos/**
-- Ladder, quiz and 90-day plan: **https://linnoff88-dev.github.io/arckhe-/guia/en/escada/**
+- Ranking of the 13 businesses: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/en/**
+- Video (16:9 and short, in Portuguese): **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/arckhe-/videos/**
+- Ladder, quiz and 90-day plan: **https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/en/escada/**
 
 (Technical demands / Market opportunity / Durability and growth)
 
