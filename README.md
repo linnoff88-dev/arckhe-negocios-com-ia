@@ -1,8 +1,8 @@
 ï»¿# NegêÂ³cios com IA: os 13 do pior ao melhor ê¢â¬â e por onde comeêÂ§ar
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -58,6 +58,6 @@ Todo dia aparece um negêÂ³cio novo para abrir com inteligêÂªncia artif
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
