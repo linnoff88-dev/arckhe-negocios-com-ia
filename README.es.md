@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Negocios con IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/es/)
+[![Negocios con IA](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/)](https://linnoff88-dev.github.io/arckhe-negocios-com-ia/guia/es/)
 
 ## Qué es
 
