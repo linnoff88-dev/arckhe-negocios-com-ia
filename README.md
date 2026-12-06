@@ -47,4 +47,4 @@ Todo dia aparece um negócio novo para abrir com inteligência artificial, e esc
 6. ⚙️ `python3 scripts/build.py` — monta ranking e escada nos 3 idiomas.
 7. 🧠 Conferir no navegador (360 px a 1920 px, teste e abas) e `git push` (GitHub Pages).
 8. 🤖 Explicavideo 16:9 + 9:16 (`roda_ev.sh`, avatar no estúdio HeyGen) → lives1 + Metricool linnoff88-dev.
-9. 🧠 Portal (https://linnoff88-dev.github.io/arckhe-negocios-com-ia), área no eventos e tópico no Telegram ARCKHÉ AI.IA.
+9. 🧠 Portal (https://linnoff88-dev.github.io/arckhe-negocios-com-ia/), área no eventos e tópico no Telegram ARCKHÉ AI.IA.
